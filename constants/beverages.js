@@ -1,0 +1,111 @@
+// 3D ikon dosyaları
+const BEVERAGE_IMAGES = {
+  water: require('../assets/beverages/water.png'),
+  tea: require('../assets/beverages/tea.png'),
+  coffee: require('../assets/beverages/coffee.png'),
+  soda: require('../assets/beverages/soda.png'),
+  juice: require('../assets/beverages/juice.png'),
+  icetea: require('../assets/beverages/icetea.png'),
+  cola: require('../assets/beverages/cola.png'),
+  milk: require('../assets/beverages/milk.png'),
+  energy: require('../assets/beverages/energy.png'),
+  ayran: require('../assets/beverages/ayran.png'),
+};
+
+export const BEVERAGES = [
+  {
+    id: 'water',
+    name: 'Su',
+    icon: 'water',
+    image: BEVERAGE_IMAGES.water,
+    waterRatio: 1.0,
+    color: '#42A5F5',
+    defaultAmount: 200,
+  },
+  {
+    id: 'tea',
+    name: 'Çay',
+    icon: 'tea',
+    image: BEVERAGE_IMAGES.tea,
+    waterRatio: 0.99,
+    color: '#A1887F',
+    defaultAmount: 200,
+  },
+  {
+    id: 'coffee',
+    name: 'Kahve',
+    icon: 'coffee',
+    image: BEVERAGE_IMAGES.coffee,
+    waterRatio: 0.98,
+    color: '#8D6E63',
+    defaultAmount: 150,
+  },
+  {
+    id: 'soda',
+    name: 'Soda',
+    icon: 'bottle-soda-classic',
+    image: BEVERAGE_IMAGES.soda,
+    waterRatio: 0.95,
+    color: '#90A4AE',
+    defaultAmount: 200,
+  },
+  {
+    id: 'juice',
+    name: 'Meyve Suyu',
+    icon: 'fruit-citrus',
+    image: BEVERAGE_IMAGES.juice,
+    waterRatio: 0.88,
+    color: '#FFA726',
+    defaultAmount: 200,
+  },
+  {
+    id: 'icetea',
+    name: 'Ice Tea',
+    icon: 'glass-cocktail',
+    image: BEVERAGE_IMAGES.icetea,
+    waterRatio: 0.90,
+    color: '#FFB74D',
+    defaultAmount: 330,
+  },
+  {
+    id: 'cola',
+    name: 'Kola',
+    icon: 'bottle-soda',
+    image: BEVERAGE_IMAGES.cola,
+    waterRatio: 0.90,
+    color: '#EF5350',
+    defaultAmount: 330,
+  },
+  {
+    id: 'milk',
+    name: 'Süt',
+    icon: 'glass-mug-variant',
+    image: BEVERAGE_IMAGES.milk,
+    waterRatio: 0.87,
+    color: '#B0BEC5',
+    defaultAmount: 200,
+  },
+  {
+    id: 'energy',
+    name: 'Enerji İçeceği',
+    icon: 'lightning-bolt',
+    image: BEVERAGE_IMAGES.energy,
+    waterRatio: 0.85,
+    color: '#69F0AE',
+    defaultAmount: 250,
+  },
+  {
+    id: 'ayran',
+    name: 'Ayran',
+    icon: 'cup',
+    image: BEVERAGE_IMAGES.ayran,
+    waterRatio: 0.90,
+    color: '#80CBC4',
+    defaultAmount: 200,
+  },
+];
+
+export const QUICK_AMOUNTS = [100, 200, 330, 500];
+
+export const DEFAULT_WEIGHT = 70;
+export const ML_PER_KG = 30;
